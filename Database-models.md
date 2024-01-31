@@ -126,3 +126,5 @@ const Post = mongoose.model('Post', postItem);
 
 export default Post;
 ```
+# Models(Version 2)
+....
