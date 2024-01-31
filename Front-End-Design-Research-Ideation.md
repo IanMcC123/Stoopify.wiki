@@ -8,8 +8,12 @@ Below are a list of sites to be used for design inspiration for our platform. Li
   - Color scheme used is coherent throughout the website
   - Easy to navigate
   - Sub-tabs in main page that help users find subsection quickly
-- Site #2
-  - Key Features
+
+- Site #2 (https://www.roomandboard.com)
+  - Centered Title
+  - Minimalistic look in terms of texts
+  - A lot of Tabs which are to be easy to follow
+  - Too many pictures on the first page.
 
 ### Technical Resources
 
