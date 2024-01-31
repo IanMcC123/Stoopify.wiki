@@ -1,6 +1,7 @@
 ###Models( Versrion 1)
 
 ##User model 
+```javascript
 import mongoose from 'mongoose';
 
 const userSchema = new mongoose.Schema(
@@ -58,8 +59,10 @@ const userSchema = new mongoose.Schema(
 const User = mongoose.model('User', userSchema);
 
 export default User;
+```
 
 ##Post Model
+```javascript
 import mongoose from 'mongoose';
 
 const commentSchema = new mongoose.Schema(
@@ -122,3 +125,4 @@ const postItem = new mongoose.Schema(
 const Post = mongoose.model('Post', postItem);
 
 export default Post;
+```
