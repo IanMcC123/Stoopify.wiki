@@ -4,8 +4,10 @@
 
 Below are a list of sites to be used for design inspiration for our platform. Listed under each website are notes on how and why key design features stand out and why.
 
-- Site #1
-  - Key Features
+- Site #1 : kaiyo.com
+  - Color scheme used is coherent throughout the website
+  - Easy to navigate
+  - Sub-tabs in main page that help users find subsection quickly
 - Site #2
   - Key Features
 
