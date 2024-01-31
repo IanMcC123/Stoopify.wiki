@@ -1,6 +1,6 @@
 # Welcome to the Stoopify wiki!
 
-### Here, you will find any and all documents related to team work metrics, task delegation, code description, development process updates, and much more. 
+**Here, you will find any and all documents related to team work metrics, task delegation, code description, development process updates, and much more.**
 
 Please direct any questions to any of the following emails:
 
