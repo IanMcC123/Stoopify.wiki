@@ -55,6 +55,12 @@ The following are some relevant commands to be used in you rtermianl to navigate
 - Stage, commit, and push changes to new branch. 
 - **You will not be able to view your new branch or its changes until there is a push to it. Do not worry if it is not visible in the GUI initially.** 
 
+- If you wish to avoid manually setting branch upstream when creating new branch, you can enable a flag to do it for you when you create branches off of main.
+  - ```git config --global push.autoSetupRemote true```
+  - If you do this, you will be able to push to new branches immediately.
+- You can manually do this in order to push to a new branch if needed:
+  - ```git push --set-upstream origin <new-branch-name>```
+
 ### Branch Command Overview
 
 - **Recommended for new branches** Create new branch + checking out
@@ -65,6 +71,8 @@ The following are some relevant commands to be used in you rtermianl to navigate
   - ```git branch -d <branch-name>```  
 - Delete specified branch ('unsafe' delete - git allows deletion if there are unmerged changes)
   - ```git branch -D <branch-name>```  
+- Delete remote branch
+  - ```git push origin --delete <branch-name>```
 - Rename current branch to ```<new-branch-name>```
   - ```git branch -m <new-branch-name>``` 
 - List all remote branches
