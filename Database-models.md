@@ -1,6 +1,6 @@
 # Models(Versrion 1)
 
-## User model 
+## User Model 
 ```javascript
 import mongoose from 'mongoose';
 
@@ -126,7 +126,7 @@ const Post = mongoose.model('Post', postItem);
 
 export default Post;
 ```
-## Message model
+## Message Model
 ```javascript
 import mongoose from 'mongoose';
 
